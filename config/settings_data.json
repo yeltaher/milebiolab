@@ -32,7 +32,7 @@
       "header": {
         "type": "header",
         "settings": {
-          "show_announcement": false,
+          "show_announcement": true,
           "announcement_text": "Ottieni il 10% di sconto sul tuo primo ordine  • Spedizione gratuita da € 75",
           "announcement_link_text": "Acquista Ora",
           "announcement_link": "shopify://collections",
