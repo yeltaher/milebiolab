@@ -66,6 +66,29 @@
     },
     "1793372234ef85e9e1": {
       "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_659b171_k99fLe": {
+          "type": "ai_gen_block_659b171",
+          "settings": {
+            "collection": "box-ritual",
+            "eyebrow": "Una selezione speciale",
+            "heading": "Un dono che fa",
+            "desktop_width_percent": 100,
+            "product_limit": 8,
+            "card_width": 220,
+            "speed": 40,
+            "background_color": "#F7F5F0",
+            "card_background": "#FAF8F5",
+            "text_color": "#1A1A1A",
+            "gold_color": "#80602C",
+            "olive_color": "#4A5340"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_659b171_k99fLe"
+      ],
       "settings": {}
     },
     "blocks_g9adUC": {
@@ -481,29 +504,6 @@
     },
     "179629661586aacc24": {
       "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_659b171_Xz68cp": {
-          "type": "ai_gen_block_659b171",
-          "settings": {
-            "collection": "box-ritual",
-            "eyebrow": "Una selezione speciale",
-            "heading": "Un dono che fa bene alla pelle",
-            "desktop_width_percent": 100,
-            "product_limit": 8,
-            "card_width": 220,
-            "speed": 40,
-            "background_color": "#F7F5F0",
-            "card_background": "#FAF8F5",
-            "text_color": "#1A1A1A",
-            "gold_color": "#80602C",
-            "olive_color": "#4A5340"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_659b171_Xz68cp"
-      ],
       "settings": {}
     }
   },
