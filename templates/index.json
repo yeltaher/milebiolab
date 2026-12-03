@@ -96,6 +96,7 @@
       "blocks": {
         "ai_gen_block_baff0e0_bMaWBC": {
           "type": "ai_gen_block_baff0e0",
+          "disabled": true,
           "settings": {
             "product": "acne-spot-care",
             "heading": "IL PROTAGONISTA fino al 15 ottobre",
